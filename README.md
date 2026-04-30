@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/theimperium-ai/theimperium-ai/main/logo.png" width="200" />
+<img src="https://avatars.githubusercontent.com/theimperium-ai" width="200" style="border-radius:50%" />
 
 # 👑 The Imperium AI
 
